@@ -7,12 +7,12 @@ dependencies:
   version: 0.8.94-0.ci.259
 - name: role-provider-service
   repository: oci://ghcr.io/pfisterer/charts
-  version: 0.13.5
+  version: 0.13.6-0.ci.86
 - name: self-service-ui
   repository: oci://ghcr.io/pfisterer/charts
   version: 0.8.233-0.ci.451
 - name: notifications
   repository: oci://ghcr.io/pfisterer/charts
   version: 0.1.6-0.ci.17
-digest: sha256:bb3a612b83a075ab8ade3048e6a5a01912f88af0fc5cf6d15a02ed68e59c31f3
-generated: "2026-12-02T09:22:39.37496069Z"
+digest: sha256:002d073530a38314b53ead266d5d2147ce79638157f0d0ccb189e82ba240295d
+generated: "2026-12-02T09:23:26.19229365Z"
