@@ -13,6 +13,6 @@ dependencies:
   version: 0.8.245-0.ci.463
 - name: notifications
   repository: oci://ghcr.io/pfisterer/charts
-  version: 0.1.6-0.ci.17
-digest: sha256:60abfc7ccd52b052a6bce03726f9a8beb83a89ae64b428b64c1883cc988b9e54
-generated: "2026-12-04T16:51:12.477729797Z"
+  version: 0.1.6-0.ci.18
+digest: sha256:ffe5ec30e5fcdcd5cb8aad3e6c8e45d8a9bf6f3b14efe101605bf508a146f543
+generated: "2026-12-04T17:00:15.759310482Z"
