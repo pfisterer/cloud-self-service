@@ -48,7 +48,7 @@ dependencies:
     repository: oci://ghcr.io/pfisterer/charts
     condition: dynamic-zones.enabled
   - name: openstack-management-api
-    version: 0.8.104-0.ci.271
+    version: 0.8.103
     repository: oci://ghcr.io/pfisterer/charts
     condition: openstack-management-api.enabled
   - name: role-provider-service
