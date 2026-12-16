@@ -10,9 +10,9 @@ dependencies:
   version: 0.16.1
 - name: self-service-ui
   repository: oci://ghcr.io/pfisterer/charts
-  version: 0.8.253
+  version: 0.8.254-0.ci.477
 - name: notifications
   repository: oci://ghcr.io/pfisterer/charts
   version: 0.1.11-0.ci.23
-digest: sha256:7be996ff1956d3da752d9ee13cf583aeb3874d9c89271c521780ae5310806a12
-generated: "2026-12-16T14:25:53.462262459Z"
+digest: sha256:af8243c8242fdf3512f0ca19609fe1482ca74a227c186fade6d931a72f343160
+generated: "2026-12-16T14:27:19.714823152Z"
