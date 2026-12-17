@@ -4,15 +4,15 @@ dependencies:
   version: 0.9.4
 - name: openstack-management-api
   repository: oci://ghcr.io/pfisterer/charts
-  version: 0.8.107
+  version: 0.8.108-0.ci.275
 - name: role-provider-service
   repository: oci://ghcr.io/pfisterer/charts
   version: 0.16.1
 - name: self-service-ui
   repository: oci://ghcr.io/pfisterer/charts
-  version: 0.8.256
+  version: 0.8.257-0.ci.481
 - name: notifications
   repository: oci://ghcr.io/pfisterer/charts
-  version: 0.1.10
-digest: sha256:b4590f249d3ba4b1bfa8a30f77a1f9f39c74771ac93e8a9b6d47462d05b7daa5
-generated: "2026-12-17T16:37:52.003535+01:00"
+  version: 0.1.11-0.ci.23
+digest: sha256:c681d20038f8d0016492c042300ab8dfb06b8af69ff41836681c91770bc23661
+generated: "2026-12-17T15:40:47.45154573Z"
