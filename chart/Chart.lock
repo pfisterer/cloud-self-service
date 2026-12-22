@@ -1,18 +1,18 @@
 dependencies:
 - name: dynamic-zones
   repository: oci://ghcr.io/pfisterer/charts
-  version: 0.9.7-0.ci.172
+  version: 0.9.6
 - name: openstack-management-api
   repository: oci://ghcr.io/pfisterer/charts
-  version: 0.8.113-0.ci.280
+  version: 0.8.113
 - name: role-provider-service
   repository: oci://ghcr.io/pfisterer/charts
   version: 0.16.1
 - name: self-service-ui
   repository: oci://ghcr.io/pfisterer/charts
-  version: 0.8.270-0.ci.494
+  version: 0.8.270
 - name: notifications
   repository: oci://ghcr.io/pfisterer/charts
-  version: 0.1.11-0.ci.23
-digest: sha256:8076257666731aee4875b140b2ddea387a834707bce4ac1831571feec2efdf92
-generated: "2026-12-21T09:50:36.68816557Z"
+  version: 0.1.10
+digest: sha256:ab2a73eb15a329a2523a5b53e9c52e8cc50c057553682e11091361c9eaa6edb9
+generated: "2026-12-22T16:27:37.472612+01:00"
